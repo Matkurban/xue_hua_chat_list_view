@@ -1,4 +1,4 @@
-name: chat_list_view
+name: xue_hua_chat_list_view
 description: "A zero-dependency bidirectional Flutter chat list with O(1) ID jumping and visual anchor retention."
 version: 1.0.0
 homepage: https://matkurban.github.io/chat_list_view/

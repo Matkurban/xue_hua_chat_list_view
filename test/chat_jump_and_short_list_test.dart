@@ -1,4 +1,4 @@
-import 'package:chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/chat_list_view.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
