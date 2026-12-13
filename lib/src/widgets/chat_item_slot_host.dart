@@ -1,4 +1,3 @@
-import 'package:flutter/scheduler.dart';
 import 'package:flutter/widgets.dart';
 
 import '../config/chat_item_animation_config.dart';
@@ -115,11 +114,6 @@ class _ChatItemSlotHostState<T> extends State<ChatItemSlotHost<T>>
     widget.slot.isRemovingNotifier.addListener(_onRemovingChanged);
     if (playEntry) _entryCtrl.forward();
     if (widget.slot.isRemovingNotifier.value) _startCollapse();
-    SchedulerBinding.instance.addPostFrameCallback((_) {
-      if (mounted && !widget.slot.isDisposed) {
-        widget.slot.allowMorphTransition = true;
-      }
-    });
   }
 
   /// 更新动画配置或重新绑定插槽退场监听器。
@@ -231,16 +225,16 @@ class _ChatItemSlotHostState<T> extends State<ChatItemSlotHost<T>>
                 : ChatAutoTimeDivider(label: label);
           },
         ),
-        AnimatedSize(
-          duration:
-              (widget.animationConfig.enableMorphAnimation &&
-                  widget.slot.allowMorphTransition)
-              ? widget.animationConfig.morphDuration
-              : Duration.zero,
-          curve: widget.animationConfig.morphCurve,
-          alignment: Alignment.topCenter,
-          child: highlightedContent,
-        ),
+        if (widget.animationConfig.enableMorphAnimation &&
+            widget.animationConfig.morphDuration > Duration.zero)
+          AnimatedSize(
+            duration: widget.animationConfig.morphDuration,
+            curve: widget.animationConfig.morphCurve,
+            alignment: Alignment.topCenter,
+            child: highlightedContent,
+          )
+        else
+          highlightedContent,
       ],
     );
 

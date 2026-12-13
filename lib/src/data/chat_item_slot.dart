@@ -74,11 +74,6 @@ class ChatItemSlot<T> {
   /// Whether a `ChatItemSlotHost` is currently mounted for this slot.
   bool isMounted = false;
 
-  /// 是否允许在后续内容更新时触发原地平滑尺寸过渡（首次挂载完成后激活）。
-  ///
-  /// Whether subsequent payload updates should use smooth in-place size morphing.
-  bool allowMorphTransition = false;
-
   String? _formattedTime;
   DateTime? _timestamp;
   bool _isHighlighted = false;

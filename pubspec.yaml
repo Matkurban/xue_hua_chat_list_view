@@ -3,7 +3,7 @@ description: >-
   Enterprise-grade, zero-dependency bidirectional chat message list engine for
   Flutter with O(1) jumping, per-item slot isolation, and same-frame visual
   anchor retention.
-version: 1.0.0
+version: 1.0.1
 homepage: https://matkurban.github.io/chat_list_view/
 repository: https://github.com/Matkurban/chat_list_view
 topics:

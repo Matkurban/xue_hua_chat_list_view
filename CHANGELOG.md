@@ -1,3 +1,7 @@
+## 1.0.1
+
+* Improve `AnimatedSize` zero-duration compatibility across Flutter 3.47–3.52 stable releases, convert all built-in default widget labels to English with rich customization properties, and add standard Dart package `skills/`.
+
 ## 1.0.0
 
 * Initial enterprise release of `chat_list_view` with zero third-party dependencies.
