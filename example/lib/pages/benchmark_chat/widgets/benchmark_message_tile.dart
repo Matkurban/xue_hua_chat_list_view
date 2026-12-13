@@ -1,4 +1,4 @@
-import 'package:chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/chat_list_view.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../models/benchmark_message.dart';

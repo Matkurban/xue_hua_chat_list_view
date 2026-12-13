@@ -35,11 +35,11 @@ An enterprise-grade, **zero-dependency** pure Flutter SDK bidirectional chat mes
 
 ## Getting Started
 
-Add `chat_list_view` to your `pubspec.yaml`:
+Add `xue_hua_chat_list_view` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  chat_list_view: ^1.0.0
+  xue_hua_chat_list_view: ^1.0.0
 ```
 
 Fetch packages:
@@ -61,7 +61,7 @@ dart run skills@ get
 ## Quick Start
 
 ```dart
-import 'package:chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/chat_list_view.dart';
 import 'package:flutter/widgets.dart';
 
 class ChatMessage {
@@ -281,5 +281,5 @@ cd example && flutter run
 ## Additional Information
 
 - [中文文档 (Chinese Documentation)](README_zh.md)
-- Live Web Benchmark: https://matkurban.github.io/chat_list_view/
-- Repository: https://github.com/Matkurban/chat_list_view
+- Live Web Benchmark: https://matkurban.github.io/xue_hua_chat_list_view/
+- Repository: https://github.com/Matkurban/xue_hua_chat_list_view

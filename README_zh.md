@@ -39,7 +39,7 @@
 
 ```yaml
 dependencies:
-  chat_list_view: ^1.0.0
+  xue_hua_chat_list_view: ^1.0.0
 ```
 
 拉取依赖：
@@ -61,7 +61,7 @@ dart run skills@ get
 ## 快速上手示例
 
 ```dart
-import 'package:chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/chat_list_view.dart';
 import 'package:flutter/widgets.dart';
 
 class ChatMessage {
@@ -298,5 +298,5 @@ cd example && flutter run
 ## 更多链接
 
 - [English Documentation](README.md)
-- 在线交互演示（GitHub Pages）：https://matkurban.github.io/chat_list_view/
-- 源码仓库：https://github.com/Matkurban/chat_list_view
+- 在线交互演示（GitHub Pages）：https://matkurban.github.io/xue_hua_chat_list_view/
+- 源码仓库：https://github.com/Matkurban/xue_hua_chat_list_view
