@@ -1,10 +1,8 @@
-# chat_list_view
+# xue_hua_chat_list_view
 
 [English](README.md) | [中文](README_zh.md)
 
-企业级纯 Flutter SDK **零第三方依赖**通用高性能双向聊天消息列表引擎（对标 Telegram / 微信 / 飞书 / Discord）。
-
-**在线交互压测演示地址（Live Demo）：** https://matkurban.github.io/chat_list_view/
+**在线交互压测演示地址（Live Demo）：** https://matkurban.github.io/xue_hua_chat_list_view/
 
 ---
 
@@ -61,7 +59,7 @@ dart run skills@ get
 ## 快速上手示例
 
 ```dart
-import 'package:xue_hua_chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart';
 import 'package:flutter/widgets.dart';
 
 class ChatMessage {

@@ -10,7 +10,7 @@ description: >-
 
 # chat_list_view overlays & chrome widgets
 
-Authoritative customization guide for all built-in default UI components and builder typedefs exported by `package:xue_hua_chat_list_view/chat_list_view.dart`.
+Authoritative customization guide for all built-in default UI components and builder typedefs exported by `package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart`.
 
 All built-in widgets use **pure English defaults** and expose granular styling and text/formatter properties so you can reuse the built-in widget inside a `*Builder` callback while tweaking only 1 or 2 properties (such as localized labels or brand colors).
 

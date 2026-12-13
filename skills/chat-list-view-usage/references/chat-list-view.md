@@ -1,6 +1,6 @@
 # ChatListView\<T\> & Configurations
 
-- Import: `package:xue_hua_chat_list_view/chat_list_view.dart`
+- Import: `package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart`
 - Kind: public `StatefulWidget` (`ChatListView<T>`) + `const` immutable configuration classes.
 
 ## `ChatListView<T>` Constructor

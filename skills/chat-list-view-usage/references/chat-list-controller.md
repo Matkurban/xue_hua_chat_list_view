@@ -1,6 +1,6 @@
 # ChatListController\<T\> & Models
 
-- Import: `package:xue_hua_chat_list_view/chat_list_view.dart`
+- Import: `package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart`
 - Ordering invariant: `index 0` is **newest** (bottom edge), `index length - 1` is **oldest** (top edge).
 
 ## Constructor

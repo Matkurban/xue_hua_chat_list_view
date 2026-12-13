@@ -15,7 +15,7 @@ Authoritative usage guide for `ChatListView<T>` and `ChatListController<T>` in `
 Import:
 
 ```dart
-import 'package:xue_hua_chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart';
 ```
 
 `chat_list_view` depends purely on `flutter: sdk: flutter` (`package:flutter/widgets.dart` & `rendering.dart`) with zero third-party dependencies and zero `material_ui` coupling.
@@ -52,7 +52,7 @@ import 'package:xue_hua_chat_list_view/chat_list_view.dart';
 ## Minimal Compiling Example
 
 ```dart
-import 'package:xue_hua_chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart';
 import 'package:flutter/widgets.dart';
 
 class ChatMsg {

@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:xue_hua_chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart';
 
 import '../../mock/benchmark_mock_repository.dart';
 import '../../models/benchmark_message.dart';

@@ -1,10 +1,8 @@
-# chat_list_view
+# xue_hua_chat_list_view
 
 [English](README.md) | [中文](README_zh.md)
 
-An enterprise-grade, **zero-dependency** pure Flutter SDK bidirectional chat message list engine engineered to Telegram, WeChat, Lark, and Discord standards.
-
-**Live Online Interactive Demo:** https://matkurban.github.io/chat_list_view/
+**Live Online Interactive Demo:** https://matkurban.github.io/xue_hua_chat_list_view/
 
 ---
 
@@ -61,7 +59,7 @@ dart run skills@ get
 ## Quick Start
 
 ```dart
-import 'package:xue_hua_chat_list_view/chat_list_view.dart';
+import 'package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart';
 import 'package:flutter/widgets.dart';
 
 class ChatMessage {

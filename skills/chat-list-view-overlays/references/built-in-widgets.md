@@ -1,6 +1,6 @@
 # Built-in Default Widgets & `ChatDateFormatter`
 
-All default widgets live in `package:xue_hua_chat_list_view/chat_list_view.dart` and require zero Material or Cupertino dependencies.
+All default widgets live in `package:xue_hua_chat_list_view/xue_hua_chat_list_view.dart` and require zero Material or Cupertino dependencies.
 
 ## 1. `ChatUnreadFloatingPill`
 
