@@ -63,7 +63,7 @@ jobs:
           flutter analyze
       - name: Build web demo
         working-directory: example
-        run: flutter build web --release --base-href /chat_list_view/
+        run: flutter build web --release --base-href /xue_hua_chat_list_view/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: example/build/web
