@@ -1,3 +1,7 @@
+** 1.0.1
+
+* rename skill directories to match package prefix
+
 ## 1.0.0
 
 * Initial enterprise release of `chat_list_view` with zero third-party dependencies.

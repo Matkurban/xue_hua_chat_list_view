@@ -48,7 +48,7 @@ flutter pub get
 
 ### 安装随包附带的 Dart 标准 AI Agent Skills
 
-本插件已内置标准 Dart Agent 技能（`chat-list-view-usage` 与 `chat-list-view-overlays`），添加依赖后可执行以下命令一键安装到工程中，辅助 AI 编码助手零幻觉精准接入：
+本插件已内置标准 Dart Agent 技能（`xue_hua_chat_list_view-usage` 与 `xue_hua_chat_list_view-overlays`），添加依赖后可执行以下命令一键安装到工程中，辅助 AI 编码助手零幻觉精准接入：
 
 ```bash
 dart run skills@ get

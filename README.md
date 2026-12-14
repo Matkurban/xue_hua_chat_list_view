@@ -48,7 +48,7 @@ flutter pub get
 
 ### Install Bundled AI Agent Skills
 
-This package ships standard Dart agent skills (`chat-list-view-usage` and `chat-list-view-overlays`). After adding the dependency, install them into your workspace with:
+This package ships standard Dart agent skills (`xue_hua_chat_list_view-usage` and `xue_hua_chat_list_view-overlays`). After adding the dependency, install them into your workspace with:
 
 ```bash
 dart run skills@ get

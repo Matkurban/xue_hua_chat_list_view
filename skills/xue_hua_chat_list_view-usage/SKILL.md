@@ -1,5 +1,5 @@
 ---
-name: chat-list-view-usage
+name: xue_hua_chat_list_view-usage
 description: >-
   Integrate and control ChatListView and ChatListController from chat_list_view.
   Use when building an IM or AI chat message list, inserting or updating single
