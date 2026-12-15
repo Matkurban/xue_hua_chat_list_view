@@ -1,5 +1,5 @@
 ---
-name: xue_hua_chat_list_view-overlays
+name: xue-hua-chat-list-view-overlays
 description: >-
   Customize chat_list_view default overlays, time dividers, date capsules, and
   highlight wrappers, or supply custom builder typedefs. Use when styling

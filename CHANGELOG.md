@@ -1,4 +1,8 @@
-** 1.0.1
+## 1.0.2
+
+* fix skills name problem
+
+## 1.0.1
 
 * rename skill directories to match package prefix
 
